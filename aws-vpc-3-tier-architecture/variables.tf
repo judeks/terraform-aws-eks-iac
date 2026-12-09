@@ -1,7 +1,7 @@
-variable "owner" {
-  description = "Owner of the VPC"
+variable "business_unit" {
+  description = "Business Unit Name"
   type = string
-  default = "my-name"
+  default = "my-business-unit"
 }
 
 variable "region" {
@@ -53,21 +53,18 @@ variable "availability_zones" {
 variable "public_subnets" {
   description = "Public Subnets"
   type = list(string)
-  default = ["10.0.101.0/24", "10.0.102.0/24"]
 }
 
 # VPC Private Subnets
 variable "private_subnets" {
   description = "Private Subnets"
   type = list(string)
-  default = ["10.0.1.0/24", "10.0.2.0/24"]
 }
 
 # VPC Database Subnets
 variable "database_subnets" {
   description = "Database Subnets"
   type = list(string)
-  default = ["10.0.151.0/24", "10.0.152.0/24"]
 }
 
 # VPC Create Database Subnet Group (True / False)

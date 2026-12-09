@@ -1,8 +1,8 @@
 # Define Local Values in Terraform
 locals {
-  owners = var.owner
+  owners = var.business_unit
   environment = var.environment
-  name = "${var.owner}-${var.environment}"
+  name = "${var.business_unit}-${var.environment}"
   tags = {
     owners = local.owners
     environment = local.environment

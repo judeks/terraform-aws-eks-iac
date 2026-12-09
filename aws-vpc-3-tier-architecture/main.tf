@@ -40,6 +40,8 @@ module "vpc" {
     Type = "private-subnet"
   }
 
+ 
+
   database_subnet_tags = {
     Type = "database-subnet"
   }
@@ -48,7 +50,12 @@ module "vpc" {
 
   vpc_tags = local.tags
 
-  # 9. Active l'attribution automatique d'adresses IP publiques pour les instances dans les sous-réseaux publics
+  # 9. Définit si une seule passerelle NAT doit être créée pour tous les sous-réseaux privés (True) ou si une passerelle NAT doit être créée pour chaque sous-réseau privé (False)  
+  single_nat_gateway = var.vpc_single_nat_gateway
+
+  # # 10. Définit si les instances dans les sous-réseaux publics doivent recevoir une adresse IP publique automatiquement (True) ou non (False)
   map_public_ip_on_launch = true
+
+
 
 }

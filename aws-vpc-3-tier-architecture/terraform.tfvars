@@ -1,12 +1,12 @@
-owner = "simon"
+business_unit = "finance"
 environment = "staging"
 region = "us-east-1"
 vpc_name = "my-vpc-3-tier-staging"
 cidr_block = "10.0.0.0/16"
 availability_zones = ["us-east-1a", "us-east-1b"]
 public_subnets = ["10.0.101.0/24", "10.0.102.0/24"]
-private_subnets = ["10.0.1.0/24", "10.0.2.0/24"]
-database_subnets= ["10.0.151.0/24", "10.0.152.0/24"]
+private_subnets = ["10.0.121.0/24", "10.0.122.0/24"]
+database_subnets= ["10.0.131.0/24", "10.0.132.0/24"]
 vpc_create_database_subnet_group = true 
 vpc_create_database_subnet_route_table = true   
 vpc_enable_nat_gateway = true  

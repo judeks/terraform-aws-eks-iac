@@ -9,7 +9,7 @@ output "vpc_id" {
 # VPC CIDR blocks
 output "vpc_cidr_block" {
   description = "The CIDR block of the VPC"
-  value       = module.vpc.cidr_block
+  value       = module.vpc.vpc_cidr_block
 }
 
 # VPC Private Subnets

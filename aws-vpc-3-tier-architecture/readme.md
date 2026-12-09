@@ -4,12 +4,12 @@ Ce dépôt permet de déployer une architecture VPC 3-tiers évolutive et optimi
 
 ## Aperçu de l'architecture
 
-![Architecture VPC](./chemin/vers/votre/schema.png)
+![Architecture VPC](images/vpc-architecture-3-tier.jpg)
 
 * **CIDR du VPC :** `10.0.0.0/16` réparti sur 2 zones de disponibilité (`us-east-1a`, `us-east-1b`).
 * **Sous-réseaux publics (Public Subnets) :** `10.0.101.0/24`, `10.0.102.0/24` (Internet Gateway & NAT Gateway).
-* **Sous-réseaux privés (Private Subnets) :** `10.0.1.0/24`, `10.0.2.0/24` (Couche applicative / instances EC2).
-* **Sous-réseaux de base de données (Database Subnets) :** `10.0.151.0/24`, `10.0.152.0/24` (Table de routage isolée, aucun accès Internet).
+* **Sous-réseaux privés (Private Subnets) :** `10.0.121.0/24`, `10.0.122.0/24` (Couche applicative / instances EC2).
+* **Sous-réseaux de base de données (Database Subnets) :** `10.0.131.0/24`, `10.0.132.0/24` (Table de routage isolée, aucun accès Internet).
 * **Optimisation des coûts :** Utilisation d'une seule passerelle NAT (`single_nat_gateway = true`) afin de réduire les coûts hors-production.
 
 ## Prérequis
