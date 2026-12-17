@@ -1,0 +1,19 @@
+# Local .terraform directories, state files, crash logs, and CLI configs
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraformrc
+terraform.rc
+.terraform.tfstate.lock.info
+
+# Environment variables and local overrides
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+./private-key
